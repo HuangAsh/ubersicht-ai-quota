@@ -1,0 +1,8 @@
+*
+!/.gitignore
+!/LICENSE
+!/README.md
+!/ai-quota.jsx
+!/install.py
+!/sync_codex.mjs
+!/sync_gemini_quota.py
